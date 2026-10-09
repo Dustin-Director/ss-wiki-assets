@@ -1,0 +1,295 @@
+[
+ {
+  "file": "D10.json",
+  "nonempty": 79,
+  "single": 77,
+  "strict": 77,
+  "mixed": 2,
+  "worst_hu": 0,
+  "left_vs_horzpos": {
+   "half": 3
+  },
+  "examples": []
+ },
+ {
+  "file": "D04.json",
+  "nonempty": 64,
+  "single": 62,
+  "strict": 59,
+  "off": 3,
+  "mixed": 2,
+  "worst_hu": 2.0,
+  "left_vs_horzpos": {},
+  "examples": [
+   {
+    "para": 4,
+    "size": 1100,
+    "pct": 130,
+    "computed_hu": 1430.0,
+    "stored": [
+     [
+      1100,
+      332
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "연구개발과제명\n"
+   },
+   {
+    "para": 5,
+    "size": 1100,
+    "pct": 130,
+    "computed_hu": 1430.0,
+    "stored": [
+     [
+      1100,
+      332
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "(과제번호)\n"
+   },
+   {
+    "para": 17,
+    "size": 1100,
+    "pct": 130,
+    "computed_hu": 1430.0,
+    "stored": [
+     [
+      1100,
+      332
+     ],
+     [
+      1100,
+      332
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "(예시 : XX기관의 최근 3개 회계"
+   }
+  ]
+ },
+ {
+  "file": "D05.json",
+  "nonempty": 17,
+  "single": 17,
+  "strict": 17,
+  "worst_hu": 0,
+  "left_vs_horzpos": {
+   "half": 4
+  },
+  "examples": []
+ },
+ {
+  "file": "D29.json",
+  "nonempty": 218,
+  "single": 213,
+  "strict": 201,
+  "mixed": 5,
+  "off": 12,
+  "worst_hu": 2.0,
+  "left_vs_horzpos": {
+   "half": 2
+  },
+  "examples": [
+   {
+    "para": 30,
+    "size": 1000,
+    "pct": 165,
+    "computed_hu": 1650.0,
+    "stored": [
+     [
+      1000,
+      652
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "--------------------"
+   },
+   {
+    "para": 34,
+    "size": 1000,
+    "pct": 155,
+    "computed_hu": 1550.0,
+    "stored": [
+     [
+      1000,
+      552
+     ],
+     [
+      1000,
+      552
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "※ 입찰자가 면세사업자인 경우 입찰금"
+   },
+   {
+    "para": 50,
+    "size": 1000,
+    "pct": 145,
+    "computed_hu": 1450.0,
+    "stored": [
+     [
+      1000,
+      452
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "--------------------"
+   },
+   {
+    "para": 62,
+    "size": 900,
+    "pct": 150,
+    "computed_hu": 1350.0,
+    "stored": [
+     [
+      900,
+      452
+     ],
+     [
+      900,
+      452
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "이 입찰의 사업금액은 전체 사업기간을"
+   },
+   {
+    "para": 64,
+    "size": 900,
+    "pct": 150,
+    "computed_hu": 1350.0,
+    "stored": [
+     [
+      900,
+      452
+     ],
+     [
+      900,
+      452
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "전자입찰의 취소 신청은 「전자조달의 "
+   },
+   {
+    "para": 66,
+    "size": 900,
+    "pct": 150,
+    "computed_hu": 1350.0,
+    "stored": [
+     [
+      900,
+      452
+     ],
+     [
+      900,
+      452
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "이 입찰은 입찰가격이 예정가격의 10"
+   }
+  ]
+ },
+ {
+  "file": "D03.json",
+  "nonempty": 3487,
+  "single": 3387,
+  "strict": 3333,
+  "mixed": 100,
+  "off": 54,
+  "worst_hu": 40357.0,
+  "left_vs_horzpos": {
+   "half": 355
+  },
+  "examples": [
+   {
+    "para": 31,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "1순위 소분류 명칭\n"
+   },
+   {
+    "para": 32,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "00%\n"
+   },
+   {
+    "para": 33,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "2순위 소분류 명칭\n"
+   },
+   {
+    "para": 34,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "00%\n"
+   },
+   {
+    "para": 35,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "3순위 소분류 명칭\n"
+   },
+   {
+    "para": 36,
+    "size": 900,
+    "pct": 130,
+    "computed_hu": 1170.0,
+    "stored": [
+     [
+      900,
+      272
+     ]
+    ],
+    "has_object_anchor": false,
+    "text": "00%\n"
+   }
+  ]
+ }
+]

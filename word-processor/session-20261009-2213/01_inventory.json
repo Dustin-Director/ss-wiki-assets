@@ -1,0 +1,637 @@
+{
+ "generated": "2026-10-09 22:13 KST session",
+ "notes": [
+  "All Drive inputs are read-only copies extracted under the session scratchpad; originals in Drive untouched.",
+  "NOT AVAILABLE: HWP-DOCX-v2-test-pack.zip (build_v2.py, audit_corpus.py, DirectProbe.java, RawInfo.java, D10_V2_*.docx, v2 report/REPLAY/json), 25 other corpus originals, V2 actual Word PDFs, Hancom-saved HWPX."
+ ],
+ "uploads": [
+  {
+   "path": "1a1b842a-WORD_PROCESSOR_HANDOFF.txt",
+   "sha256": "1d9f05d1cdac5d1b78becabf7967413220beefb989dd88e1c2b93492ac0e47d2",
+   "bytes": 57349,
+   "class": "HANDOFF"
+  },
+  {
+   "path": "ea320789-WORD_PROCESSOR_HANDOFF.html",
+   "sha256": "84b3ac1160895b2a28aafa8e434090e1228e3afb5ee27f590f3c64f63b003f73",
+   "bytes": 64942,
+   "class": "HANDOFF"
+  }
+ ],
+ "drive_downloads": [
+  {
+   "name": "D10-restoration-test.zip",
+   "drive_file_id": "1Kf4ikePLyR-ULcbmu8WbqNdzqhQjRX0q",
+   "sha256": "16567f177651e72adc41b8d22f40b5161a5026969b24b40d5a906ecee26592d6"
+  },
+  {
+   "name": "hwp-word-five-document-test.zip",
+   "drive_file_id": "1KIGHdyNTNPxvtT3JgarDDQc1tVj9awfT",
+   "sha256": "f98cc10096c894e230e9a815bb848d92e7f71c671d6cd26dabeaf94a20ff2fc7"
+  },
+  {
+   "name": "result_PDF.zip",
+   "drive_file_id": "19N0dOq3AqXsInr9ilzD2RTD7PdtKuuXc",
+   "sha256": "7c7e728ff97aab11ed88af77d8f055347c776b1a2818a46f1fac652772079d3c"
+  },
+  {
+   "name": "D10_PAGE.pdf",
+   "drive_file_id": "1jF-TFnnqqb0DWzJl8qfM08cUdQu5C8bH",
+   "sha256": "ac4e107f717e011372c06dbb7f0fbd93dca2154cd96516c83781d22a8399a960"
+  },
+  {
+   "name": "D10_PARAGRAPH.pdf",
+   "drive_file_id": "14LLBFABTsyCgYgm34rIv2ItO6BpqBPRR",
+   "sha256": "5be556da7b467664d31a7aa51384bd4a1501c054c30c7fab972f72eea7bf66a2"
+  },
+  {
+   "name": "D10_TABLE.pdf",
+   "drive_file_id": "1GznyAs9SGg9GC84Qjo6vO_3QysGkPEOT",
+   "sha256": "8b44347e3d776cd172b431797d10057300569b7c358cd0de904e8bf5e42df969"
+  },
+  {
+   "name": "D10_COMBINED.pdf",
+   "drive_file_id": "1tNsnF82zuIjEjxNRS3ZEjZZZhEA3adGz",
+   "sha256": "8cafd9fcedb2a0d754f32e10ce5aafeeafbd2d6c0f849256f6e7226bfe7d4e7d"
+  },
+  {
+   "name": "D10_FONT_ONLY.pdf",
+   "drive_file_id": "1FyagKbcqnSUofUGDAOxZM4oWot56NWgR",
+   "sha256": "df2c6e4f1d9725d9cb37f9133343cd29f50708571a363f579b7f088ac750ee5c"
+  }
+ ],
+ "extracted_inputs": [
+  {
+   "path": "D10-restoration-test/font-test/D10_FONT_ONLY.docx",
+   "sha256": "d43754c6ce119b674ceaafd7bbdc241ff36efe906a7e8676a5b1961f6a286fe7",
+   "bytes": 11566,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "D10-restoration-test/property-audit/30-document-property-audit.json",
+   "sha256": "7063ecabc2e10d32810fd3257e7d8e7ab33874530db439319cfc7e3d4bdd6146",
+   "bytes": 62938,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/realworld/corpus/D10.hwp",
+   "sha256": "10325a3ed6efdae84f6d4dd869b0ec7d96ef6e6f12d76710d0085b9125aa947e",
+   "bytes": 89088,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "D10-restoration-test/realworld/rhwp/D10.hwpx",
+   "sha256": "794e5896f490910e53adcb4d16cb8f2366a9239135a84ec15f988f99206a1d67",
+   "bytes": 16832,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/D10-test-report.txt",
+   "sha256": "0c7bef2eb80a0b211b43616f753162b07c1800f9f3f6cca57b564d1880f6620e",
+   "bytes": 7420,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/D10_COMBINED.docx",
+   "sha256": "7ab14bf393294b13800b4e5e6294be0599d84c5a4edbb61634aba53d6e8dd949",
+   "bytes": 12018,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/D10_PAGE.docx",
+   "sha256": "b219ccc2cb827d3c74d345713c4591e53e2adfc4b267b936e237f37a6901cd4c",
+   "bytes": 11541,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/D10_PARAGRAPH.docx",
+   "sha256": "6f76aedd0d215d3529a557064c64ec638443540026815212e7dae14294a8d052",
+   "bytes": 11886,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/D10_TABLE.docx",
+   "sha256": "05b28a74911e29a3f537721dc0bfab2bd122c353c6bc011a2c70f4e3fc1628a4",
+   "bytes": 11741,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/SourceValues.java",
+   "sha256": "be6d87bceabfd8eafbeefa1599253ff30ecf76620dd23c9ef5acfd79cebdd9b6",
+   "bytes": 992,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/changes.json",
+   "sha256": "42576fcb84953de876d9223e56f54919622f0256f005389ded9fd0da9a350cf6",
+   "bytes": 127848,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/local-output-metrics.json",
+   "sha256": "ba44e0e9c98887562d999f74625c12e37f6ea5e9bce56550b9960d258aff4060",
+   "bytes": 10685,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/restore_d10.py",
+   "sha256": "8f7298f5e051997cc405618a87e4ba7ed506aa922e05d5e454fdd380429ff38e",
+   "bytes": 9033,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "D10-restoration-test/restoration-probe/source-values.tsv",
+   "sha256": "b8d1764af4af503718f43775f5ce3da8b43f290bd78d88bc7ec28bb57e7a8b27",
+   "bytes": 3811,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "actual-word-v1/D10_COMBINED.pdf",
+   "sha256": "8cafd9fcedb2a0d754f32e10ce5aafeeafbd2d6c0f849256f6e7226bfe7d4e7d",
+   "bytes": 448127,
+   "class": "ACTUAL_WORD_PDF V1 variant (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "actual-word-v1/D10_FONT_ONLY.pdf",
+   "sha256": "df2c6e4f1d9725d9cb37f9133343cd29f50708571a363f579b7f088ac750ee5c",
+   "bytes": 251331,
+   "class": "ACTUAL_WORD_PDF V1 variant (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "actual-word-v1/D10_PAGE.pdf",
+   "sha256": "ac4e107f717e011372c06dbb7f0fbd93dca2154cd96516c83781d22a8399a960",
+   "bytes": 442225,
+   "class": "ACTUAL_WORD_PDF V1 variant (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "actual-word-v1/D10_PARAGRAPH.pdf",
+   "sha256": "5be556da7b467664d31a7aa51384bd4a1501c054c30c7fab972f72eea7bf66a2",
+   "bytes": 451248,
+   "class": "ACTUAL_WORD_PDF V1 variant (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "actual-word-v1/D10_TABLE.pdf",
+   "sha256": "8b44347e3d776cd172b431797d10057300569b7c358cd0de904e8bf5e42df969",
+   "bytes": 456144,
+   "class": "ACTUAL_WORD_PDF V1 variant (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "hwp-word-five-document-test/00-검증안내.txt",
+   "sha256": "549532a3b2e0648b6526c0cab2ed05ba62ca95532530302142b3fb8b3288730b",
+   "bytes": 4108,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "hwp-word-five-document-test/01-original-hwp/D03.hwp",
+   "sha256": "01bbcd853fc986e7a843a3e5f7b5dfb53835bb12236fba0b5acf932e63146314",
+   "bytes": 429568,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "hwp-word-five-document-test/01-original-hwp/D04.hwp",
+   "sha256": "64523d273487b9b81e63c656dd522ea90f6ecc1afe7e1743d3320072cc3a659f",
+   "bytes": 66560,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "hwp-word-five-document-test/01-original-hwp/D05.hwp",
+   "sha256": "ecc0969c4753fd1af0bd89813ac60fe6ce1034120a32b83531f1254d2478accc",
+   "bytes": 36352,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "hwp-word-five-document-test/01-original-hwp/D10.hwp",
+   "sha256": "10325a3ed6efdae84f6d4dd869b0ec7d96ef6e6f12d76710d0085b9125aa947e",
+   "bytes": 89088,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "hwp-word-five-document-test/01-original-hwp/D29.hwp",
+   "sha256": "0d8b17df34f01db3331362fc1a80af026aea6f99f8452bb8bfb0270a7dc698a5",
+   "bytes": 730624,
+   "class": "INPUT_ORIGINAL"
+  },
+  {
+   "path": "hwp-word-five-document-test/02-direct-docx/D03.docx",
+   "sha256": "4dd8d7c6de85d9489c041d899580ae3a38f5b87e8bf17beae4464ac0dddfec94",
+   "bytes": 287774,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/02-direct-docx/D04.docx",
+   "sha256": "77ab5f42f9c7d36c05191c5787ef3406a57ffb67402e1a35a51645d86721e82e",
+   "bytes": 8315,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/02-direct-docx/D05.docx",
+   "sha256": "1d3c811392f7e65af89f1abc30b048add9e75e54f4f176236e8cd54c490fcffc",
+   "bytes": 6900,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/02-direct-docx/D10.docx",
+   "sha256": "3615e5bf85b9f15f6c5020aa45ee875dd8f53f6dedd29bfb7515e17c6a1f6972",
+   "bytes": 12255,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/02-direct-docx/D29.docx",
+   "sha256": "393c635daf2269e2ca269ba4ed011b04a81e3e14b31479a45026982e3d2516ed",
+   "bytes": 203441,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/03-optional-rhwp-hwpx/D03.hwpx",
+   "sha256": "2a126546ec57d732e0ef6ad9e672427a9a31ad73c6c7cd178fc7630a7ab4432e",
+   "bytes": 357204,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "hwp-word-five-document-test/03-optional-rhwp-hwpx/D04.hwpx",
+   "sha256": "f97e70cbcadd3019919aa7a73ac1851dd88473d662f383417ec30de6b2bc0d21",
+   "bytes": 14006,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "hwp-word-five-document-test/03-optional-rhwp-hwpx/D05.hwpx",
+   "sha256": "45a29bee2d04a9e5da7fd4b4ed12b1a0532082264766726c0ae786e64531c289",
+   "bytes": 11606,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "hwp-word-five-document-test/03-optional-rhwp-hwpx/D10.hwpx",
+   "sha256": "794e5896f490910e53adcb4d16cb8f2366a9239135a84ec15f988f99206a1d67",
+   "bytes": 16832,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "hwp-word-five-document-test/03-optional-rhwp-hwpx/D29.hwpx",
+   "sha256": "be6babb8a7f9d753d3099dc23a709d3fde45475b2c7dcbfb78b6f3bee4bb8623",
+   "bytes": 209683,
+   "class": "CONVERTER_INTERMEDIATE_HWPX (not independent truth)"
+  },
+  {
+   "path": "hwp-word-five-document-test/04-optional-via-rhwp-docx/D03.docx",
+   "sha256": "e4d3eb54139890f36f870b50fb3f6934a8831424c694371a984755100909d9fb",
+   "bytes": 287822,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/04-optional-via-rhwp-docx/D04.docx",
+   "sha256": "fde65c1940a214c9d86f75c447b80a726b034e07b323d69af506edfb3f5fb98a",
+   "bytes": 8315,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/04-optional-via-rhwp-docx/D05.docx",
+   "sha256": "aa7d0e5383fd513db96c9a07b4596a2ae05764da6974496f54d3f94725c9796b",
+   "bytes": 6903,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/04-optional-via-rhwp-docx/D10.docx",
+   "sha256": "107b62221c3cf4a094528e9526cc6643efa31212b76a1211d2b1112df71bd108",
+   "bytes": 12257,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/04-optional-via-rhwp-docx/D29.docx",
+   "sha256": "59af8b17038a7534102d6ee11e0d1a8618edd3adfde78ae186719eb1e9f578d1",
+   "bytes": 203495,
+   "class": "PRIOR_DOCX_VARIANT"
+  },
+  {
+   "path": "hwp-word-five-document-test/05-reference/D29_official.pdf",
+   "sha256": "46c2643d03287694f95f3a28f9dbaef4e6c4fcf99654681fdd070f77a89ab338",
+   "bytes": 529019,
+   "class": "PUBLISHER_PDF (not Hancom output of this file)"
+  },
+  {
+   "path": "hwp-word-five-document-test/06-agent-pdf/D03_RHWP.pdf",
+   "sha256": "07bcb4a629f5eb77059d72f76df1d4b068c325c3d28fbce9076d46612d44d42f",
+   "bytes": 2074993,
+   "class": "PRIOR_LOCAL_RHWP_PDF (not Hancom)"
+  },
+  {
+   "path": "hwp-word-five-document-test/06-agent-pdf/D04_RHWP.pdf",
+   "sha256": "dab7604c1f856802e988ec037b093b25287f04191afb76eed01105e5c27eeb57",
+   "bytes": 27034,
+   "class": "PRIOR_LOCAL_RHWP_PDF (not Hancom)"
+  },
+  {
+   "path": "hwp-word-five-document-test/06-agent-pdf/D05_RHWP.pdf",
+   "sha256": "c61f631abe6ba4b3c4944f960a0dcf6fc465cc7789cb3f83ab53a7bb77de05f5",
+   "bytes": 22609,
+   "class": "PRIOR_LOCAL_RHWP_PDF (not Hancom)"
+  },
+  {
+   "path": "hwp-word-five-document-test/06-agent-pdf/D10_RHWP.pdf",
+   "sha256": "9a18a4f6d1d53eb6a14bed448828793085bd3eb3b2a0cde9371613e659d132dc",
+   "bytes": 92749,
+   "class": "PRIOR_LOCAL_RHWP_PDF (not Hancom)"
+  },
+  {
+   "path": "hwp-word-five-document-test/06-agent-pdf/D29_RHWP.pdf",
+   "sha256": "efcdf394b8ffda9b0946e96ec61f4435c15c17784c2ee6232dfe58fa78af2752",
+   "bytes": 501487,
+   "class": "PRIOR_LOCAL_RHWP_PDF (not Hancom)"
+  },
+  {
+   "path": "hwp-word-five-document-test/manifest.json",
+   "sha256": "d8c100460a731e85ba54217e212beb5e1d5b5073c5ad37724f7207d0e2b603ea",
+   "bytes": 7437,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "hwp-word-five-document-test/실행기록.txt",
+   "sha256": "200210d266d7e0efcf59c42233a662035709ba729a8dec4892abd5c31c43344a",
+   "bytes": 1559,
+   "class": "PRIOR_RECORD/CODE"
+  },
+  {
+   "path": "result_PDF/01/D03.pdf",
+   "sha256": "b68f51d9b2149897549dcf0f5cdcac679c1fc34d0ed7d9a27d408f6c66c6db39",
+   "bytes": 3168352,
+   "class": "ACTUAL_HANCOM_PDF (producer=cairo 1.15.12; Hancom build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/01/D04.pdf",
+   "sha256": "8da525d8927a07cfe2bb9f3dd3ff8010bea80be6887bb7dc2477312385633d36",
+   "bytes": 43693,
+   "class": "ACTUAL_HANCOM_PDF (producer=cairo 1.15.12; Hancom build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/01/D05.pdf",
+   "sha256": "4a471ba963f041305a0154b014091921e7a3e6bcb0139626445acba2d951330b",
+   "bytes": 42148,
+   "class": "ACTUAL_HANCOM_PDF (producer=cairo 1.15.12; Hancom build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/01/D10.pdf",
+   "sha256": "0f7164d0211ea14c2e48be03e29b6965b2af385096b426b8281f34cd2ac9462b",
+   "bytes": 250499,
+   "class": "ACTUAL_HANCOM_PDF (producer=cairo 1.15.12; Hancom build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/01/D29.pdf",
+   "sha256": "ec0348f3d10b5dce90618e4a9270a33feb75cc9eb14ec025d986852fa8f22890",
+   "bytes": 1600266,
+   "class": "ACTUAL_HANCOM_PDF (producer=cairo 1.15.12; Hancom build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/02/D03.pdf",
+   "sha256": "7da694c0111347ef11b5ed9fc730855e849fe6e35bc25dff8e2ec8a809bf9f54",
+   "bytes": 2459812,
+   "class": "ACTUAL_WORD_PDF initial direct DOCX (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/02/D04.pdf",
+   "sha256": "0314ae3e3283e50516ad02e5d6296ad86bc5898c60c762aa98722976d514ae19",
+   "bytes": 99195,
+   "class": "ACTUAL_WORD_PDF initial direct DOCX (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/02/D05.pdf",
+   "sha256": "401935bf77f911d42d106cd7618976d603f15cb96b5cee86d56467267381a39c",
+   "bytes": 88791,
+   "class": "ACTUAL_WORD_PDF initial direct DOCX (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/02/D10.pdf",
+   "sha256": "ce40634187948d2041d0379b04c156469561b76d374793655af379851784516d",
+   "bytes": 226773,
+   "class": "ACTUAL_WORD_PDF initial direct DOCX (metadata Word 2016; build UNKNOWN)"
+  },
+  {
+   "path": "result_PDF/02/D29.pdf",
+   "sha256": "0b9174a67663adab018d9b67ac66af4c6a2561f6cde604171c0f498147e94dd4",
+   "bytes": 524022,
+   "class": "ACTUAL_WORD_PDF initial direct DOCX (metadata Word 2016; build UNKNOWN)"
+  }
+ ],
+ "session_outputs": [
+  {
+   "path": "code/build_v2r.py",
+   "sha256": "305a8e8962b6626bd81cc913d86e2868f8432277664f65307b26f8dbfcdd2b07",
+   "bytes": 12226,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/ctrl_trace.py",
+   "sha256": "78eff1a1c523fd7194ac299f0b301d19f7c4506a7946343539656f072fc223b3",
+   "bytes": 2568,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/edit_proxy.py",
+   "sha256": "06344ac28dc12f2f84f40525ffbd5fc8da2154ecfe1fc960ebb8f08a6ac7d9b1",
+   "bytes": 1722,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/hwp_raw.py",
+   "sha256": "6b3c94f88b85236b87a6b10cbd273d24ea1495a361b84cd131bc364cdcc90887",
+   "bytes": 5657,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/pdf_measure.py",
+   "sha256": "98415295d2ad1d65ce4606994f4a66e97764a6746ff3995e7a0cb4e7680d5797",
+   "bytes": 2383,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/precheck.py",
+   "sha256": "46e4aa1e56fa9e0b38261d7e3ea714b5cd4cd092dcf74da484f7f1fa26814ebe",
+   "bytes": 2300,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "code/sample_lines.py",
+   "sha256": "10f876ccfaaa820ae5a2f4da70ca635c56734bd1a62745abce43e1d66af7e04c",
+   "bytes": 2187,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/docx/V2R_COMBINED.docx",
+   "sha256": "d7a337128ae83db8556dc830057e0bfaae9cfdf69826c04805992f67663a964a",
+   "bytes": 11813,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/V2R_INDENT.docx",
+   "sha256": "4977cfb57ca8d32e96c468cc25ba062af346a3c9014e2b7632049e267e47459c",
+   "bytes": 11544,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/V2R_LINE.docx",
+   "sha256": "cbac1a829575212024fbacb6ec572fa5ff5072efb1c933256f6867343fcf3150",
+   "bytes": 11650,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/X1_PAGE_MARGIN.docx",
+   "sha256": "456a328e21487e3cf5b379181a2c5de36b2c03c85d201f0be43ce755a5aba4cf",
+   "bytes": 11564,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/X2_PAGE_HDRREF.docx",
+   "sha256": "f069138d9feabea5701a2a1338d8d11bcadb715328eed0d6bef88e8f3c55fb85",
+   "bytes": 11542,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/X3_COMB_HANG.docx",
+   "sha256": "e9d05718e701a08ad3b85ee439de2f062e6793169c9ad3c959e1025831fa9f89",
+   "bytes": 11973,
+   "class": "SESSION_V2R/X DOCX (not original V2)"
+  },
+  {
+   "path": "outputs/docx/changes-v2r.json",
+   "sha256": "d8e566ebe87ba579285115c77b06a9c6412f186f68bc4de455cec6723475458d",
+   "bytes": 52115,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E1_SENTENCE.docx",
+   "sha256": "0a29f96a3023e58587cb46c7b7456ae8e449b26c17cd0bdaf55f8360c003991e",
+   "bytes": 11810,
+   "class": "LO-resaved edit proxy DOCX (not Word)"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E1_SENTENCE.pdf",
+   "sha256": "872952c608918cc35606575d15d879b7194bc5306e9e87e01ef39bbe4c792bbd",
+   "bytes": 180270,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E2_SIZE12.docx",
+   "sha256": "69355224e56d1e0451ec7d7c70541a052d44699d9fe7219ec1befb9a513f5a85",
+   "bytes": 11747,
+   "class": "LO-resaved edit proxy DOCX (not Word)"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E2_SIZE12.pdf",
+   "sha256": "b4cb1c2dcd920b51579899c4b39934c8046aa6c66f2269a05c77588559d4276c",
+   "bytes": 178238,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E3_TABLE_ROW.docx",
+   "sha256": "36d0e07b79306297be1793c17b94a2c3423be0318e2aaa0dd7aece54e223c955",
+   "bytes": 11744,
+   "class": "LO-resaved edit proxy DOCX (not Word)"
+  },
+  {
+   "path": "outputs/edit-proxy-lo/E3_TABLE_ROW.pdf",
+   "sha256": "e0de9894962e74988ed3d988dac69185e8cd00851ca6b4f4a8b82accefe2c130",
+   "bytes": 179082,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/D10_COMBINED.pdf",
+   "sha256": "bb6077ff12b52b05320c416711be5693aee1bb00045581164ea0993342fd0c2f",
+   "bytes": 180155,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/D10_FONT_ONLY.pdf",
+   "sha256": "805e8102a61d2107654ee3f18ff74a4a9366f99f795620872d61869fe4d0028b",
+   "bytes": 178664,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/D10_PAGE.pdf",
+   "sha256": "639826f477737a5e86c25b9048cf44c40d1d137324394eb69fa2f7c363b190f9",
+   "bytes": 178802,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/D10_PARAGRAPH.pdf",
+   "sha256": "435fa9764e2f5d0588db78a3765864e9b31c3ed78abb1bed68041e32ef3c03d1",
+   "bytes": 180674,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/D10_TABLE.pdf",
+   "sha256": "416bca930829ecba84d8cd55143bf3a62f4f540fd0ebe068715ed7da8f5873ea",
+   "bytes": 179260,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/V2R_COMBINED.pdf",
+   "sha256": "7f5416f02b254763c8ba4d528442f75bc7adf7e86d9f284cf193edefb398f0f6",
+   "bytes": 178169,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/V2R_INDENT.pdf",
+   "sha256": "63ab0596548901652b341ca90bdac94b0832c2532da768cb252a441622600ce8",
+   "bytes": 178766,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/V2R_LINE.pdf",
+   "sha256": "d9411334ab51f9005f0996b74001cd7e0803c9f863cabb03e242b9c14593d604",
+   "bytes": 178196,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/X1_PAGE_MARGIN.pdf",
+   "sha256": "ec4d68b027b686b04bbf4360f66956ce73abaf2d50a0bb575685ab2f436df3a4",
+   "bytes": 178787,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/X2_PAGE_HDRREF.pdf",
+   "sha256": "4c1fc5704f33f4e7fbeb6e4091ea8da359d53cf76a1697eeab76ba0c0bc5f86c",
+   "bytes": 178675,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/local-lo-pdf/X3_COMB_HANG.pdf",
+   "sha256": "b9e419e219033b29962c4c114289673af7e5482fb35e67ceff984a1ed7f6a3ea",
+   "bytes": 178808,
+   "class": "LOCAL_LO_24.2 render (not Word)"
+  },
+  {
+   "path": "outputs/measurements/actual-pdf-probes.json",
+   "sha256": "058112464593cf7290a29061e33133261f5150b15ace14c4bdbfc8e1a2fcc05d",
+   "bytes": 29935,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/measurements/actual-summary.txt",
+   "sha256": "f6456f98608c2aebe7f69679c53af9e81c1e84deb8cc8f1d2b68963b5361186b",
+   "bytes": 2038,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/measurements/d03-tall-line-trace.json",
+   "sha256": "c08148a1a0448b310d73720c35c2e186bdf5764c8a0daa9c4bce421694898fd5",
+   "bytes": 25098,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/measurements/edit-proxy-lo-summary.txt",
+   "sha256": "012659927b4b24eb1b4d4dbb02b3418073aabcac0e92fb5fcc9fa7b62e7ab81c",
+   "bytes": 830,
+   "class": "LO-resaved edit proxy DOCX (not Word)"
+  },
+  {
+   "path": "outputs/measurements/local-lo-summary.txt",
+   "sha256": "5ae0bb7b0b92859f8b217153e61529a852ebb201b5d89a11fc58f25b29e6f172",
+   "bytes": 3124,
+   "class": "SESSION_CODE/RECORD"
+  },
+  {
+   "path": "outputs/measurements/precheck-5docs.json",
+   "sha256": "4fb889497ce4ce7d298e8d4b1b12c0b644108f9e02720a177bc8c2905834e06f",
+   "bytes": 4368,
+   "class": "SESSION_CODE/RECORD"
+  }
+ ]
+}

@@ -1,0 +1,1645 @@
+[
+ {
+  "file": "x/result_PDF/01/D10.pdf",
+  "pages": 2,
+  "metadata": {
+   "format": "PDF 1.5",
+   "title": "",
+   "author": "",
+   "subject": "",
+   "keywords": "",
+   "creator": "",
+   "producer": "cairo 1.15.12 (http://cairographics.org)",
+   "creationDate": "D:20261009075118Z",
+   "modDate": "",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.0,
+   842.0
+  ],
+  "fonts": [
+   "AEABCD+CairoFont-16-0",
+   "ARFYRX+CairoFont-41-0",
+   "ASCBKR+CairoFont-13-0",
+   "AYCYXP+CairoFont-16-1",
+   "BIHSQQ+CairoFont-39-0",
+   "BXJGJG+CairoFont-6-1",
+   "CCRSUV+CairoFont-5-1",
+   "CKRHPL+CairoFont-17-1",
+   "CQGYRU+CairoFont-33-0",
+   "DALDFW+CairoFont-20-0",
+   "DBJFEI+CairoFont-25-0",
+   "DCEPRU+CairoFont-19-0",
+   "DCRQVN+CairoFont-12-0",
+   "DSJTJQ+CairoFont-30-1",
+   "FNJUZD+CairoFont-15-0",
+   "FRRXND+CairoFont-12-1",
+   "FUFTED+CairoFont-7-0",
+   "GDCUKM+CairoFont-8-0",
+   "GUXYZL+CairoFont-15-1",
+   "GVQYEW+MalgunGothic-Regular",
+   "HPIJYE+CairoFont-23-0",
+   "HXVAZJ+CairoFont-14-0",
+   "IBJPHE+CairoFont-5-0",
+   "IGJNLR+MalgunGothic-Regular",
+   "ITGIJW+CairoFont-24-1",
+   "JBGPCU+CairoFont-11-1",
+   "JIQSDP+CairoFont-20-1",
+   "JLEMGK+CairoFont-39-1",
+   "JQUFJJ+CairoFont-40-1",
+   "JVGNFP+CairoFont-9-0",
+   "KHBMBY+CairoFont-2-0",
+   "KJHBGG+CairoFont-9-1",
+   "KKTNLB+CairoFont-36-0",
+   "KTTQEL+CairoFont-7-1",
+   "KXVPKY+CairoFont-24-0",
+   "LIYDYY+CairoFont-25-1",
+   "LJMOHE+CairoFont-33-1",
+   "MJLKMV+CairoFont-10-1",
+   "MUVWGZ+CairoFont-38-0",
+   "NCZXSJ+CairoFont-26-0",
+   "NFBWVZ+CairoFont-13-1",
+   "NKMEQP+HCRDotum",
+   "NRSLNV+CairoFont-35-0",
+   "NSGPXB+CairoFont-29-1",
+   "OCZQQE+CairoFont-29-0",
+   "ODIKOZ+CairoFont-27-1",
+   "OKEUBV+CairoFont-35-1",
+   "ONKDGG+CairoFont-40-0",
+   "OUTHEX+CairoFont-41-1",
+   "OZSRLP+CairoFont-21-1",
+   "PNLPPA+CairoFont-10-0",
+   "PNXKCX+CairoFont-37-1",
+   "PTJRKX+CairoFont-4-0",
+   "PZJQLP+CairoFont-14-1",
+   "QGQHHX+CairoFont-22-0",
+   "QTHCFP+CairoFont-21-0",
+   "RXBPZM+CairoFont-22-1",
+   "SILXNQ+CairoFont-17-0",
+   "SPACFG+CairoFont-32-1",
+   "SWJKJR+CairoFont-38-1",
+   "TFVOXS+CairoFont-18-1",
+   "TMJIHZ+CairoFont-8-1",
+   "UBSVTY+CairoFont-11-0",
+   "UCDIBK+CairoFont-3-1",
+   "VHCRZX+CairoFont-23-1",
+   "VLUZLX+CairoFont-27-0",
+   "VULEDM+CairoFont-2-1",
+   "WRSAPU+CairoFont-34-0",
+   "XEYLFN+CairoFont-4-1",
+   "XMSICF+HCRDotum",
+   "XOLULX+CairoFont-28-0",
+   "XPIXYC+CairoFont-6-0",
+   "XSQMYW+CairoFont-18-0",
+   "XUTEHG+CairoFont-32-0",
+   "YBEKEF+CairoFont-34-1",
+   "YKMYZX+CairoFont-31-1",
+   "YZTORA+CairoFont-36-1",
+   "ZCADIA+CairoFont-19-1",
+   "ZLRNJZ+CairoFont-31-0",
+   "ZMUYEG+CairoFont-28-1",
+   "ZMYNXX+CairoFont-26-1"
+  ],
+  "chars_nows": 2655,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 1,
+     "text": "상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등 공",
+     "x": 90.72,
+     "y": 651.36,
+     "fonts": [
+      "MalgunGothic-Regular"
+     ],
+     "sizes": [
+      9.84
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 2,
+     "text": "연구개발기관명    :",
+     "x": 240.0,
+     "y": 683.28,
+     "fonts": [
+      "CairoFont-25-0",
+      "CairoFont-25-1"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": " ▸주관연구개발기관공동연구개발기관주관연구개발기관의 장공동연구개발기관의 장",
+     "x": 67.67,
+     "y": 395.52,
+     "fonts": [
+      "HCRDotum",
+      "MalgunGothic-Regular"
+     ],
+     "sizes": [
+      9.84
+     ]
+    },
+    {
+     "page": 2,
+     "text": "연구개발기관의 장 ",
+     "x": 240.0,
+     "y": 698.64,
+     "fonts": [
+      "CairoFont-26-0",
+      "CairoFont-26-1"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [],
+   "date_line": [
+    {
+     "page": 2,
+     "text": "년      월      일",
+     "x": 439.68,
+     "y": 621.6,
+     "fonts": [
+      "CairoFont-24-0",
+      "CairoFont-24-1"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 2,
+     "text": "산 업 통 상 부 장 관 한 국 산 업 기 술 기 획 평 가 원 장",
+     "x": 132.72,
+     "y": 763.2,
+     "fonts": [
+      "CairoFont-28-0",
+      "CairoFont-28-1"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용",
+     "x": 255.6,
+     "y": 181.2,
+     "fonts": [
+      "CairoFont-2-0",
+      "CairoFont-2-1"
+     ],
+     "sizes": [
+      9.84
+     ]
+    },
+    {
+     "page": 2,
+     "text": "검토 내용",
+     "x": 255.6,
+     "y": 67.92,
+     "fonts": [
+      "CairoFont-29-0",
+      "CairoFont-29-1"
+     ],
+     "sizes": [
+      9.84
+     ]
+    }
+   ],
+   "title": [],
+   "kifrs": [
+    {
+     "page": 1,
+     "text": "    - 한국채택국제회계기준",
+     "x": 81.581,
+     "y": 684.24,
+     "fonts": [
+      "MalgunGothic-Regular"
+     ],
+     "sizes": [
+      9.84
+     ]
+    },
+    {
+     "page": 1,
+     "text": "제출하여야 하며한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음",
+     "x": 90.48,
+     "y": 717.36,
+     "fonts": [
+      "MalgunGothic-Regular"
+     ],
+     "sizes": [
+      9.84
+     ]
+    },
+    {
+     "page": 1,
+     "text": "    - 한국채택국제회계기준",
+     "x": 81.581,
+     "y": 752.16,
+     "fonts": [
+      "MalgunGothic-Regular"
+     ],
+     "sizes": [
+      9.84
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   181,
+   141
+  ]
+ },
+ {
+  "file": "x/result_PDF/02/D10.pdf",
+  "pages": 3,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009165937+09'00'",
+   "modDate": "D:20261009165937+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+Batang",
+   "BCDFEE+Batang",
+   "BCDGEE+CambriaMath",
+   "BCDHEE+MicrosoftYaHei",
+   "BCDIEE+MicrosoftYaHei-Bold"
+  ],
+  "chars_nows": 2651,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 60.984,
+     "y": 136.94,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.72
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 3,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 337.61,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 60.984,
+     "y": 477.79,
+     "fonts": [
+      "Batang",
+      "CambriaMath"
+     ],
+     "sizes": [
+      9.66,
+      9.72
+     ]
+    },
+    {
+     "page": 3,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 351.89,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 3,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 380.57,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 3,
+     "text": "년 월 일 ",
+     "x": 498.22,
+     "y": 284.33,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 3,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 173.06,
+     "y": 422.93,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 257.09,
+     "y": 220.1,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.61
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 213.77,
+     "y": 142.94,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 60.984,
+     "y": 175.94,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.72
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 60.984,
+     "y": 214.94,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.72,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 60.984,
+     "y": 257.3,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.72
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 60.984,
+     "y": 296.33,
+     "fonts": [
+      "Batang"
+     ],
+     "sizes": [
+      9.72,
+      9.96
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   52,
+   55,
+   10
+  ]
+ },
+ {
+  "file": "x/actual-word-v1/D10_FONT_ONLY.pdf",
+  "pages": 4,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009174524+09'00'",
+   "modDate": "D:20261009174524+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+Batang",
+   "BCDFEE+Dotum",
+   "BCDGEE+Dotum",
+   "BCDHEE+MalgunGothic",
+   "BCDIEE+MalgunGothic",
+   "BCDJEE+MalgunGothicBold",
+   "BCDKEE+MalgunGothicBold",
+   "BCDLEE+CambriaMath",
+   "BCDMEE+MicrosoftYaHei",
+   "BCDNEE+MicrosoftYaHei-Bold",
+   "BCDOEE+DotumChe",
+   "BCDPEE+DotumChe"
+  ],
+  "chars_nows": 2651,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 60.984,
+     "y": 316.13,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 3,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 707.14,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 60.984,
+     "y": 557.71,
+     "fonts": [
+      "CambriaMath",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.66,
+      9.69
+     ]
+    },
+    {
+     "page": 3,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 721.42,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 3,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 750.096,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 3,
+     "text": "년 월 일 ",
+     "x": 494.62,
+     "y": 653.86,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 4,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 172.7,
+     "y": 138.02,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 256.97,
+     "y": 231.5,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 213.77,
+     "y": 142.94,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 60.984,
+     "y": 367.97,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 60.984,
+     "y": 419.93,
+     "fonts": [
+      "Batang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 60.984,
+     "y": 475.15,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "추가적인 회계기준에 따른 자료를 전문기관에 제출하여야 하며, 한국채택국제",
+     "x": 60.984,
+     "y": 509.71,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   40,
+   44,
+   32,
+   1
+  ]
+ },
+ {
+  "file": "x/actual-word-v1/D10_PAGE.pdf",
+  "pages": 3,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009210105+09'00'",
+   "modDate": "D:20261009210105+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+Dotum",
+   "BCDFEE+Dotum",
+   "BCDGEE+MalgunGothic",
+   "BCDHEE+MalgunGothic",
+   "BCDIEE+HCRBatang",
+   "BCDJEE+MalgunGothicBold",
+   "BCDKEE+MalgunGothicBold",
+   "BCDLEE+CambriaMath",
+   "BCDMEE+MicrosoftJhengHeiRegular",
+   "BCDNEE+MicrosoftJhengHeiBold",
+   "BCDOEE+DotumChe",
+   "BCDPEE+DotumChe"
+  ],
+  "chars_nows": 2651,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 60.984,
+     "y": 157.94,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 3,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 504.91,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 60.984,
+     "y": 497.35,
+     "fonts": [
+      "CambriaMath",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.66,
+      9.69
+     ]
+    },
+    {
+     "page": 3,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 519.19,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 3,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 547.87,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 3,
+     "text": "년 월 일 ",
+     "x": 494.62,
+     "y": 439.85,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 3,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 172.7,
+     "y": 597.91,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 256.97,
+     "y": 171.02,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 213.77,
+     "y": 74.64,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 60.984,
+     "y": 209.78,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 60.984,
+     "y": 261.74,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 60.984,
+     "y": 316.97,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "추가적인 회계기준에 따른 자료를 전문기관에 제출하여야 하며, 한국채택국제",
+     "x": 60.984,
+     "y": 351.53,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   47,
+   47,
+   23
+  ]
+ },
+ {
+  "file": "x/actual-word-v1/D10_PARAGRAPH.pdf",
+  "pages": 4,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009210125+09'00'",
+   "modDate": "D:20261009210125+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+HCRBatang",
+   "BCDFEE+HCRDotum",
+   "BCDGEE+Dotum",
+   "BCDHEE+Dotum",
+   "BCDIEE+MalgunGothic",
+   "BCDJEE+MalgunGothic",
+   "BCDKEE+MalgunGothicBold",
+   "BCDLEE+MalgunGothicBold",
+   "BCDMEE+CambriaMath",
+   "BCDNEE+MicrosoftJhengHeiRegular",
+   "BCDOEE+MicrosoftJhengHeiBold",
+   "BCDPEE+DotumChe",
+   "BCEAEE+DotumChe"
+  ],
+  "chars_nows": 2651,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 60.984,
+     "y": 451.49,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 4,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 370.73,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 60.984,
+     "y": 631.39,
+     "fonts": [
+      "CambriaMath",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.66,
+      9.69
+     ]
+    },
+    {
+     "page": 4,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 390.77,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 4,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 430.85,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 4,
+     "text": "년 월 일 ",
+     "x": 494.62,
+     "y": 300.05,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 4,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 172.7,
+     "y": 486.79,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 256.97,
+     "y": 277.49,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 213.77,
+     "y": 159.26,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 60.984,
+     "y": 508.63,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 60.984,
+     "y": 565.63,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 60.984,
+     "y": 625.99,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "추가적인 회계기준에 따른 자료를 전문기관에 제출하여야 하며, 한국채택국제",
+     "x": 60.984,
+     "y": 664.18,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   34,
+   38,
+   35,
+   10
+  ]
+ },
+ {
+  "file": "x/actual-word-v1/D10_TABLE.pdf",
+  "pages": 4,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009210042+09'00'",
+   "modDate": "D:20261009210042+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+HCRBatang",
+   "BCDFEE+HCRDotum",
+   "BCDGEE+Dotum",
+   "BCDHEE+Dotum",
+   "BCDIEE+MalgunGothic",
+   "BCDJEE+MalgunGothic",
+   "BCDKEE+MalgunGothicBold",
+   "BCDLEE+MalgunGothicBold",
+   "BCDMEE+CambriaMath",
+   "BCDNEE+MicrosoftJhengHeiRegular",
+   "BCDOEE+MicrosoftJhengHeiBold",
+   "BCDPEE+DotumChe",
+   "BCEAEE+DotumChe"
+  ],
+  "chars_nows": 2679,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 61.824,
+     "y": 394.13,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 4,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 267.98,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 61.824,
+     "y": 581.83,
+     "fonts": [
+      "CambriaMath",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.66,
+      9.69
+     ]
+    },
+    {
+     "page": 4,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 282.29,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 4,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 310.97,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 4,
+     "text": "년 월 일 ",
+     "x": 494.62,
+     "y": 202.94,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 4,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 172.7,
+     "y": 361.01,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 255.62,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    },
+    {
+     "page": 2,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 155.9,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    },
+    {
+     "page": 3,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 155.9,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 212.33,
+     "y": 159.14,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 61.824,
+     "y": 446.09,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 61.824,
+     "y": 497.95,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 61.824,
+     "y": 553.15,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 61.824,
+     "y": 604.99,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   39,
+   42,
+   37,
+   6
+  ]
+ },
+ {
+  "file": "x/actual-word-v1/D10_COMBINED.pdf",
+  "pages": 4,
+  "metadata": {
+   "format": "PDF 1.7",
+   "title": "D10",
+   "author": "전유빈",
+   "subject": "",
+   "keywords": "",
+   "creator": "Microsoft® Word 2016",
+   "producer": "Microsoft® Word 2016",
+   "creationDate": "D:20261009210147+09'00'",
+   "modDate": "D:20261009210147+09'00'",
+   "trapped": "",
+   "encryption": null
+  },
+  "page_size_pt": [
+   595.32,
+   841.92
+  ],
+  "fonts": [
+   "BCDEEE+Dotum",
+   "BCDFEE+Dotum",
+   "BCDGEE+MalgunGothic",
+   "BCDHEE+MalgunGothic",
+   "BCDIEE+HCRBatang",
+   "BCDJEE+MalgunGothicBold",
+   "BCDKEE+MalgunGothicBold",
+   "BCDLEE+CambriaMath",
+   "BCDMEE+MicrosoftJhengHeiRegular",
+   "BCDNEE+MicrosoftJhengHeiBold",
+   "BCDOEE+DotumChe",
+   "BCDPEE+DotumChe"
+  ],
+  "chars_nows": 2679,
+  "probes": {
+   "sample_debt_ratio": [
+    {
+     "page": 2,
+     "text": "- 상기 부채비율 계산시 한국벤처캐피탈협회 회원사 및 중소기업진흥공단 등",
+     "x": 61.824,
+     "y": 290.81,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    }
+   ],
+   "sig_org": [
+    {
+     "page": 3,
+     "text": "연구개발기관명 : ",
+     "x": 423.31,
+     "y": 804.696,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_head": [
+    {
+     "page": 1,
+     "text": "▸ 주관연구개발기관, 공동연구개발기관, 주관연구개발기관의 장, 공동연구개",
+     "x": 61.824,
+     "y": 546.91,
+     "fonts": [
+      "CambriaMath",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.66,
+      9.69
+     ]
+    },
+    {
+     "page": 4,
+     "text": "연구개발기관의 장 : ",
+     "x": 423.31,
+     "y": 67.68,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "sig_pi": [
+    {
+     "page": 4,
+     "text": "연구책임자 : (인) ",
+     "x": 423.31,
+     "y": 107.78,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "date_line": [
+    {
+     "page": 3,
+     "text": "년 월 일 ",
+     "x": 494.62,
+     "y": 734.02,
+     "fonts": [
+      "DotumChe"
+     ],
+     "sizes": [
+      11.04
+     ]
+    }
+   ],
+   "addressee": [
+    {
+     "page": 4,
+     "text": "산 업 통 상 부 장 관 (한 국 산 업 기 술 기 획 평 가 원 장) ",
+     "x": 172.7,
+     "y": 163.7,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      12.96
+     ]
+    }
+   ],
+   "tbl_header": [
+    {
+     "page": 1,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 192.98,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    },
+    {
+     "page": 2,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 71.52,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    },
+    {
+     "page": 3,
+     "text": "검토 내용 ",
+     "x": 255.53,
+     "y": 71.52,
+     "fonts": [
+      "MalgunGothicBold"
+     ],
+     "sizes": [
+      9.71
+     ]
+    }
+   ],
+   "title": [
+    {
+     "page": 1,
+     "text": "신청자격 적정성 확인서 ",
+     "x": 212.33,
+     "y": 74.76,
+     "fonts": [
+      "Dotum"
+     ],
+     "sizes": [
+      15.96
+     ]
+    }
+   ],
+   "kifrs": [
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 부채비율 및 유동비",
+     "x": 61.824,
+     "y": 347.81,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 61.824,
+     "y": 404.93,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    },
+    {
+     "page": 2,
+     "text": "- 한국채택국제회계기준(K-IFRS)을 적용함에 따라 자본전액잠식이 발생",
+     "x": 61.824,
+     "y": 465.31,
+     "fonts": [
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69
+     ]
+    },
+    {
+     "page": 2,
+     "text": "한국채택국제회계기준과 일반기업회계기준을 혼용할 수 없음. ",
+     "x": 61.824,
+     "y": 522.43,
+     "fonts": [
+      "HCRBatang",
+      "MalgunGothic"
+     ],
+     "sizes": [
+      9.69,
+      9.96
+     ]
+    }
+   ]
+  },
+  "per_page_lines": [
+   42,
+   45,
+   33,
+   4
+  ]
+ }
+]

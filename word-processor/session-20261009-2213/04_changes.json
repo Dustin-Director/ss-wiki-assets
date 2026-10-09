@@ -1,0 +1,124 @@
+{
+ "session": "session-20261009-2213",
+ "kind": "D10-only DOCX post-processing experiments; NOT a converter/engine patch",
+ "implemented_this_session": {
+  "code/hwp_raw.py": "independent HWP5 raw reader (olefile+zlib; no hwplib/POI)",
+  "code/build_v2r.py": "rebuild of V2 rules (original build_v2.py unavailable) + 3 new controlled variants",
+  "code/pdf_measure.py, code/sample_lines.py": "PDF probes (baseline gaps, signature x, pages, fonts)",
+  "code/precheck.py": "numeric line-pitch and left-margin/horzpos prechecks",
+  "code/ctrl_trace.py": "CTRL_HEADER trace for tall lines (inline objects)",
+  "code/edit_proxy.py": "LibreOffice proxy edits on COMBINED copy (not Word)"
+ },
+ "design_only_not_implemented": [
+  "whitespace (leading space) preservation in converter",
+  "object-aware line height (atLeast/exact by inline object)",
+  "field unit registry for right/prev/next/HWPX",
+  "converter (HwpDocumentTraverser) source patch"
+ ],
+ "variants": {
+  "V2R_LINE": {
+   "base": "page",
+   "targets": [
+    "line"
+   ],
+   "sha256": "cbac1a829575212024fbacb6ec572fa5ff5072efb1c933256f6867343fcf3150",
+   "counts": {
+    "line_exact": 77,
+    "line_skipped": 2,
+    "indent_fixed": 0,
+    "hanging_set": 0
+   }
+  },
+  "V2R_INDENT": {
+   "base": "page",
+   "targets": [
+    "ind"
+   ],
+   "sha256": "4977cfb57ca8d32e96c468cc25ba062af346a3c9014e2b7632049e267e47459c",
+   "counts": {
+    "line_exact": 0,
+    "line_skipped": 0,
+    "indent_fixed": 3,
+    "hanging_set": 0
+   }
+  },
+  "V2R_COMBINED": {
+   "base": "page",
+   "targets": [
+    "ind",
+    "line",
+    "table"
+   ],
+   "sha256": "d7a337128ae83db8556dc830057e0bfaae9cfdf69826c04805992f67663a964a",
+   "counts": {
+    "line_exact": 77,
+    "line_skipped": 2,
+    "indent_fixed": 3,
+    "hanging_set": 0
+   }
+  },
+  "X1_PAGE_MARGIN": {
+   "base": "font",
+   "targets": [
+    "page"
+   ],
+   "sha256": "456a328e21487e3cf5b379181a2c5de36b2c03c85d201f0be43ce755a5aba4cf",
+   "counts": {
+    "line_exact": 0,
+    "line_skipped": 0,
+    "indent_fixed": 0,
+    "hanging_set": 0
+   }
+  },
+  "X2_PAGE_HDRREF": {
+   "base": "font",
+   "targets": [
+    "page"
+   ],
+   "sha256": "f069138d9feabea5701a2a1338d8d11bcadb715328eed0d6bef88e8f3c55fb85",
+   "counts": {
+    "line_exact": 0,
+    "line_skipped": 0,
+    "indent_fixed": 0,
+    "hanging_set": 0
+   }
+  },
+  "X3_COMB_HANG": {
+   "base": "page",
+   "targets": [
+    "ind",
+    "line",
+    "table"
+   ],
+   "sha256": "e9d05718e701a08ad3b85ee439de2f062e6793169c9ad3c959e1025831fa9f89",
+   "counts": {
+    "line_exact": 77,
+    "line_skipped": 2,
+    "indent_fixed": 3,
+    "hanging_set": 33
+   }
+  }
+ },
+ "rules": {
+  "LINE": "single-size percent paragraph: twips = round_half_even(base*rel/100*pct/100 /5), lineRule=exact; skip if mixed size or stored pitch != computed; skip empty & table-host paragraphs",
+  "INDENT": "level-0 paragraph with left>0: w:ind/@start = round_half_even(left/10) twips; evidence LINE_SEG horzpos = left/2",
+  "TABLE": "tblCellMar/tcMar/tblHeader copied verbatim from V1 D10_TABLE.docx (verified V1 rule)",
+  "X1_PAGE_MARGIN": "FONT_ONLY + pgSz/pgMar from V1 PAGE only",
+  "X2_PAGE_HDRREF": "FONT_ONLY + blank headerReference removed only (part retained)",
+  "X3_COMB_HANG": "V2R_COMBINED + paragraphs with indent<0 and no existing ind: start=(left+|indent|)/10, hanging=|indent|/10 twips"
+ },
+ "invariants_checked": [
+  "all w:r identical (c14n) to base",
+  "untargeted XML identical after removing target props and normalizing order",
+  "all package parts except word/document.xml byte-identical",
+  "paragraph text sequence 79/79 matched to raw HWP; mismatch -> STOP"
+ ],
+ "not_changed": [
+  "text incl. lost leading spaces",
+  "fonts/size/ratio/spacing",
+  "grid/snapToGrid/docGrid",
+  "empty paragraphs",
+  "table size/row height/anchor",
+  "mixed-size paragraphs (2)"
+ ]
+}
